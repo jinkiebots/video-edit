@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "folders": {
+  "raw": "raw videos",
+  "style": "editing style",
+  "inspiration": "inspiration",
+  "output": "output videos",
+  "ideas": "ideas",
+  "sounds": "sounds"
+ },
+ "review_page": "https://claude.ai/artifact/KrXD42B7BYTzXFkjDVJ8JC"
+}

@@ -149,6 +149,83 @@ Sources (round 2): beauty321.com (posts 58407, 61334, 46519, 33182, 54077, 39404
 
 ---
 
+## What's working on Instagram right now (browsed 2026-12-03)
+
+I searched Instagram for blush placement, makeup for your face shape, bigger eyes, cakey foundation, Douyin makeup,
+makeup that ages you, lashes for your eye shape, "Xiaohongshu makeup tips", contour placement, and hooded eyes.
+RedNote needs a login to show search results, so it wasn't browsed. Scan its QR code with the RedNote app in Chrome
+and Claude can search it next time.
+
+**Formats that keep showing up** (read off the thumbnails):
+- **The 4-panel effect grid:** one face, four placements, labelled "shorten / snatch / full / slimming". It's very shareable and works perfectly with freeze frames.
+- **"+5kg / −5kg" splits,** for contour and blush. The RedNote format is now on Instagram too. Your v11 inset already uses it.
+- **Face-shape charts as the cover:** illustrated faces for oval, round, long, square and heart, or "Choose your face shape" photo grids.
+- **"8 makeup style archetypes" cards** (ingenue, gamine, natural, classic, dramatic, romantic, elegant, modern), plotted against high and low visual weight. Pairs with idea 34.
+- **Hooks phrased as questions or mistakes:** "Blush makes your cheekbone wider??", "Still contouring like this to slim your face?", "SQUARE FACE MISTAKES", "Do you have hooded eyes?", "Why does my makeup look like this??"
+- **Splits:** "beginner vs professional", "try this instead ✓ / don't do this ✗", "bigger eyes vs smaller eyes", "makes you look older vs younger", "+5 y.o. / −5 y.o."
+- **Comment-reply reels:** a comment sticker reading "Can you do one for oval?" turns into a series, one reel per face shape.
+- **RedNote as the angle:** "Xiaohongshu makeup tips I wish I knew earlier", "concealer hack I learned from Chinese makeup influencers", "come out like the girls on XHS: watch this", and "this influencer has been blowing up on RedNote".
+- **Lash mapping charts:** cat-eye, glam, lifted, dolly, natural, wispy, with the length along the lash line. This backs up script 06.
+- **The midface (長臉 縮短中庭) shows up in English-language reels**, which backs up script 03.
+
+### New ideas from this (round 3)
+| # | Idea | Hook | Why |
+|---|---|---|---|
+| 41 ★ | **4 blush placements, 4 different faces** | "Same face, same blush. Four places, four different faces." | The 4-panel grid is the most shareable format seen. Freeze on each placement with its label |
+| 42 ★ | **+5kg vs −5kg, contour edition** | "This side looks 5 kilos heavier. Same contour, different place." | It's working on both apps, and you already have the inset. Wording: "heavier/lighter-looking", never "fat" |
+| 43 ★ | **RedNote tricks, translated (series)** | "Makeup tricks Chinese girls know that you don't, part 1." | Your edge is that you read RedNote and can translate it. Each part is one trick (中庭, 卧蚕, 鼻影…), with the original creator credited |
+| 44 ★ | **Face shape series from comments** | Reply sticker: "Can you do one for square faces?" | Comment-reply reels build a series and pull comments. Do oval, round, long, square, heart |
+| 45 | **Which makeup archetype are you?** | "If every trend looks wrong on you, you haven't found your archetype." | The archetype cards are popular. Combine them with the visual-weight self-test (script 07) |
+| 46 | **Do you have hooded eyes? (a 5-second test)** | "Do you have hooded eyes? Close one eye and check this." | The self-test hook works, followed by the batwing (idea 16) |
+| 47 | **Beginner vs pro, same product** | "Same blush. Beginner on the left, ten-minute fix on the right." | The split format; it teaches technique, not products |
+| 48 | **Lashes for your face shape** | "If your lashes look wrong, check your face, not just your eyes." | A twist on idea 14 that's showing up |
+| 49 | **Fresher vs heavier placement** (age split) | "Same products. This side looks fresher." | "+5 y.o. / −5 y.o." is popular. Say "fresher", never "younger" |
+| 50 | **Fix my makeup (follower photo)** | "Why does my makeup look like this?" (with their permission) | The community format: answer one follower's real problem |
+
+---
+
+## What's working on RedNote (searched 2026-12-03, signed in on rednote.com)
+
+Ten searches, with titles and likes of the top notes. ♥ = likes at the time of searching.
+
+| Search | Top notes (♥) | What it tells you |
+|---|---|---|
+| 鼻影 画法 (nose contour) | 倒推式修容法 高瘦盒型鼻 ("reverse contour for a slim, boxy nose") **330K** · 全网最全4种鼻影画法 ("the 4 nose contours") **209K** · 新手vs高手 修容画法 ("beginner vs pro contour") **103K** · 10s缩鼻翼法 ("10-second smaller nostrils") **71K** | **Nose contour is the biggest topic of all**: four notes over 100K. Your script 04 is the right bet. |
+| 新手化妆技巧 (beginner tips) | **新手vs高手！不同腮红叠涂思路 ("beginner vs pro blush layering") 308K** · 适合新手的小烟熏 ("an easy smoky eye for beginners") 94K · 巨详细新手妆容教程 ("a super detailed beginner makeup tutorial") 83K | **"Beginner vs pro" is the strongest format.** Idea 47 is validated. |
+| 底妆卡粉浮粉 (patchy base) | 极致服帖底妆攻略 不斑驳不浮粉 ("the ultimate seamless base: no patches, no lifting") **149K** · 一万三的底妆不是白学的 ("my 13,000-yuan base course paid off") 89K · 秋冬防局部卡粉 ("stop flaky patches in autumn and winter") 9K | A big, evergreen problem. Script 05 is validated. |
+| 量感 妆容 (visual weight) | 韩系厌世感亚裔妆 ("Korean-style 'world-weary' Asian makeup") 84K · 猫系韩亚妆 ("cat-style Korean-Asian makeup") 47K · 无效化妆不上镜？改对4个细节 ("makeup not showing on camera? fix these 4 details") 45K · 方圆脸天选冷都女 ("square-round faces are born for the cool city-girl look") 39K | The style words that perform: **猫系 (cat-like), 韩亚妆 (Korean-Asian), 清冷/冷都女 (cool, aloof city girl), 无效化妆 (makeup that doesn't show)**. |
+| 卧蚕画法 (aegyo-sal) | 韩系氛围妆 ("Korean 'vibe' makeup") 63K · **肉塌鼻修容开智 拒绝越修越大 ("contour that finally clicks for a fleshy, flat nose: stop making it look bigger") 59K** · 窄双也可以画的小猫眼线 ("kitten liner that works on narrow double lids") 32K · **下降眼位眼妆 究极短脸长眼 ("lowered eye position for the shortest face and longest eyes") 29K** | **Lowering the visual eye line** is a technique to steal (see idea 53). |
+| 缩短中庭 (shorten the midface) | **5个长中庭化妆误区 ("5 long-midface makeup mistakes") 29K** · doll感兔系妆 缩短中庭 ("doll-like 'bunny' makeup that shortens the midface") 28K · **2026年是长中庭元年 ("2026 is the year of the long midface") 25K** · 人中很长→拆成三段 ("a long philtrum: split it into three") 17K | The midface is a 2026 theme. Script 03 is validated, and "5 mistakes" is the format. |
+| 腮红位置 显脸小 (blush to make your face look smaller) | **高颧骨+阔面脸 两步内推颧骨 ("high cheekbones + wide face: two steps to visually move the cheekbones in") 12.7K** · 化妆师都这样打腮红 瞬间脸小一圈 ("how makeup artists do blush: your face instantly looks a size smaller") 7.4K · 大V瘦脸法 视觉-5kg ("the big influencers' face-slimming trick: visually −5 kg") 7K · 新手vs高手 不同腮红叠涂思路 ("beginner vs pro blush layering") | Sub-topics people pick: **wide face (阔面), high cheekbones (颧骨凸), square-round face (方圆脸)**. |
+| 肿眼泡 眼妆 (puffy-lid eye makeup) | 漫画感小猫妆 ("comic-style kitten makeup") 20K · 0基础亚裔感三倍大眼妆 ("zero-experience, Asian-style 3× bigger eyes") 18K · **我们化妆师不这么给肿眼泡消肿 ("this isn't how makeup artists de-puff puffy lids") 17.5K** · 肿泡眼万能消肿公式 ("the all-purpose formula for puffy eyes") 15K | "Makeup artists don't do it like this" is a strong authority-plus-myth hook. |
+| 假睫毛 眼型 (false lashes by eye shape) | pro版睫毛贴法跟练 ("follow-along: pro lash application") 54K · 选好睫毛化妆才能不烧心 ("choose the right lashes so your makeup doesn't let you down") 9.5K | Lashes come up as part of full-look reels; lash-only charts are less common here than on Instagram. |
+| 发色 妆容 搭配 (makeup to match your hair colour) | 韩系紫罗兰色系 ("Korean violet tones") 49K · 茶棕淡烟熏 ("a soft tea-brown smoky eye") 12K · 终于拍出了新发色的美 ("finally caught how good my new hair colour looks") 8.6K | Hair colour is weak as a standalone topic. Fold it into colour ideas (purple and violet are trending). |
+
+**The words RedNote hooks use** (borrow the idea in English):
+- **新手vs高手 (beginner vs pro):** the biggest format.
+- **误区 (mistakes):** "5 long-midface mistakes".
+- **开智 ("it finally clicks"):** "base / contour / makeup that finally clicks". It's the "you're not doing it wrong, you're missing one thing" reframe.
+- **邪修 (an unorthodox hack):** "the blush hack nobody teaches".
+- **视觉-5kg (visually −5 kg):** the +5 kg / −5 kg split.
+- **化妆师都这样 / 化妆师不这么 ("makeup artists do it like this" / "makeup artists don't do this"):** an authority hook.
+- **跟练 (follow-along):** a real-time follow-along. These run longer, so post them as a part 2.
+
+### New ideas from RedNote (round 4)
+| # | Idea | Hook | Based on |
+|---|---|---|---|
+| 51 ★ ✍️ `scripts/09-beginner-vs-pro-blush.md` | **Beginner vs pro: blush layering** | "Same blush. The beginner swipes it on, the pro layers it. Here's the difference." | 308K, the top beginner note |
+| 52 ★ ✍️ `scripts/10-reverse-nose-contour.md` | **Reverse contour for your nose** (倒推式修容) | "Listen up. You've been contouring your nose from the wrong end." Work from the tip back, not the brows down | 330K. Pair it with script 04 as part 2 |
+| 53 ★ ✍️ `scripts/11-lower-eye-line.md` | **Lower your eye line** (下降眼位) | "If your face looks long, it's not your face. It's where your eyes sit." Soft lower liner and shadow pull the eye down visually, which shortens the midface | 29K, plus the midface trend |
+| 54 ★ ✍️ `scripts/12-long-midface-mistakes.md` | **5 long-midface mistakes** (长中庭误区) | "If your face looks long, you're probably making one of these five mistakes." | 29K. Turns script 03 into a mistakes list |
+| 55 | **Wide face + high cheekbones: move them in** (阔面+高颧骨) | "If your cheekbones make your face look wide, blush can move them in." | 12.7K. A placement idea for a niche that wants it |
+| 56 | **Contour for a flatter, fleshier nose** (肉塌鼻) | "If contour makes your nose look bigger, it's not the contour. Your nose needs a different shape." | 59K |
+| 57 | **"Makeup artists don't de-puff like this"** (肿眼泡) | "Makeup artists don't de-puff puffy lids like this." Myth, then fix | 17.5K. Pair with idea 17 |
+| 58 | **Makeup that doesn't show on camera** (无效化妆) | "If your makeup disappears on camera, change these four details." | 45K |
+
+When you post one of these, credit or link the RedNote creator if you borrow their technique.
+
+---
+
 ## Filming notes for any of these
 - Face the window or a ring light, against a plain wall. That's the biggest gap to the reference creator's footage.
 - Hold still on the demo beats (2 s on a clean frame), so Claude can freeze on a sharp frame and draw on it.

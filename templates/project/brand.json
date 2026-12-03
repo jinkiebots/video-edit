@@ -1,0 +1,49 @@
+{
+  "name": "my reels",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "pacing": "natural",
+  "speed": 1.0,
+  "graphics": "minimal",
+  "max_seconds": 60,
+  "colors": {
+    "main": "#F28BA8",
+    "pop": "#FFF1A8",
+    "light": "#FBEFF2",
+    "soft": "#F7C3D7",
+    "caption": "#FFFFFF",
+    "caption_accent": "#FFF1A8"
+  },
+  "capcut": false,
+  "capcut_font": null,
+  "sfx": "subtle",
+  "deliver_dir": "(set by project.py setup to the output folder)",
+  "grade": null,
+  "captions": {
+    "mode": "phrase",
+    "case": "lower",
+    "size": 92,
+    "y": 260,
+    "style": "editorial"
+  },
+  "fonts": {
+    "head": {
+      "family": "Jellee",
+      "file": "fonts/Jellee-Bold.ttf",
+      "weight": 700
+    },
+    "body": {
+      "family": "Poppins",
+      "file": "fonts/Poppins-Bold.ttf",
+      "weight": 700
+    },
+    "accent": {
+      "family": "Jellee",
+      "file": "fonts/Jellee-Bold.ttf",
+      "weight": 700,
+      "style": "normal"
+    }
+  }
+}

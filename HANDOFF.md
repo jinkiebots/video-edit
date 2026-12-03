@@ -63,3 +63,15 @@ v11 drops the grade at the user's request and adds freezes, the RedNote inset an
   - capcut-cli 0.38.0 in `tools/`: CapCut desktop 9.7.1 drafts are untested, and testing needs one empty project made in the app.
   - MediaPipe face landmarker and selfie segmenter in `models/`.
   - torch and transformers for CLAP.
+
+## Update 2026-12-03 (later): folder-driven projects
+
+- The skill is now generic: `SKILL.md` describes a **reel project** folder (raw videos, editing style, inspiration,
+  output videos, plus `.reel-project.json` and `.work/`). `scripts/project.py` handles init, status, analyze, setup, next,
+  transcribe, cut, qa, pagehash and deliver. A duplicated folder is an independent project. This was tested with a
+  Finder-style copy.
+- `~/Desktop/videos` is the first project. The inspiration videos are in `inspiration/`, the style brief is
+  `editing style/STYLE.md`, and the analysis is in `editing style/_generated/`.
+- Fixes built in: the ffmpeg 9 cut fallback, sheets without `drawtext`, local Whisper only (no `npx` model download),
+  and the review-page hash computed on sorted keys.
+- `scripts/export_repo.py` rebuilds the scrubbed private-repo copy. Nothing has been pushed since the first commit.
