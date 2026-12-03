@@ -1,0 +1,25 @@
+# Allowlist: ignore everything, then unignore the project's own files.
+*
+!*/
+!.gitignore
+!README.md
+!SKILL.md
+!HANDOFF.md
+!scripts/**
+!templates/**
+!styles/**
+!assets/**
+!reference/**
+!tools/package.json
+!tools/package-lock.json
+!brand/**
+!videos/**
+# Never: secrets, caches, other people's media.
+.env*
+*cookies*
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+*.m4a
+*.webp

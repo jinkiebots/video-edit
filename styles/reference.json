@@ -1,0 +1,96 @@
+{
+  "extends": "default.json",
+  "name": "reference creator",
+  "description": "Reference creator preset (from frame analysis): two-tier captions (small lowercase lead line + huge rounded ALL-CAPS emphasis in butter yellow, coral for negative words), purple script series title with sparkles, macro inserts with a hand-drawn arrow, tight silence trim, hard cuts with 1.0->1.12 cut-zooms on emphasis words. Font paths are system stand-ins; swap in a closer display font later.",
+  "silence_trim": {
+    "enabled": true,
+    "threshold_db": -38,
+    "min_silence": 0.25,
+    "padding": 0.05,
+    "min_keep": 0.12
+  },
+  "zoom": {
+    "mode": "cut",
+    "anchor_y": 0.42
+  },
+  "captions": {
+    "mode": "two_tier"
+  },
+  "two_tier": {
+    "build": "word",
+    "fill_gaps": true,
+    "auto_tier": "lead",
+    "auto_words_per_chunk": 4,
+    "hold_after": 0.2,
+    "default_position": "lower",
+    "positions": {
+      "top": {
+        "x": 0.5,
+        "y": 0.17
+      },
+      "lower": {
+        "x": 0.5,
+        "y": 0.67
+      }
+    },
+    "default_variant": "yellow",
+    "emphasis_zoom": null,
+    "lead": {
+      "size": 38,
+      "shadow": {
+        "enabled": true,
+        "color": "#000000B0",
+        "offset": [
+          0,
+          2
+        ],
+        "blur": 5
+      }
+    },
+    "emphasis": {
+      "size": 136,
+      "color": "#FFF1A8",
+      "pop": {
+        "enabled": true,
+        "frames": 5,
+        "start_scale": 0.85,
+        "overshoot": 1.0
+      },
+      "shadow": {
+        "enabled": true,
+        "color": "#000000A0",
+        "offset": [
+          0,
+          5
+        ],
+        "blur": 14
+      }
+    },
+    "variants": {
+      "yellow": {
+        "color": "#FFF1A8"
+      },
+      "pink": {
+        "color": "#FF5A7A",
+        "outline_width": 3,
+        "outline_color": "#FFFFFF"
+      }
+    }
+  },
+  "title": {
+    "enabled": true
+  },
+  "series_title": {
+    "main": {
+      "color": "#B48CFF"
+    },
+    "sparkles": {
+      "color": "#B48CFF"
+    }
+  },
+  "macro": {
+    "zoom": 2.6,
+    "duration": 1.2,
+    "suppress_captions": true
+  }
+}

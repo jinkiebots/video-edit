@@ -1,0 +1,314 @@
+{
+ "source": "sources/IMG_4214.MOV",
+ "track": "renders/track/track.json",
+ "output": "renders/fx/IMG_4214_fx.mp4",
+ "audio_stream": "0:a:0",
+ "supersample": 2,
+ "events": [
+  {
+   "type": "dotted_path",
+   "t_start": 3.55,
+   "t_draw": 0.75,
+   "t_end": 7.1,
+   "closed": true,
+   "points": [
+    [
+     505,
+     790
+    ],
+    [
+     418,
+     665
+    ],
+    [
+     420,
+     930
+    ],
+    [
+     540,
+     915
+    ]
+   ],
+   "color": "#FFFFFF",
+   "dot": 3.4,
+   "gap": 15
+  },
+  {
+   "type": "fill_poly",
+   "t_start": 4.34,
+   "t_fade": 0.3,
+   "t_end": 7.1,
+   "alpha": 0.33,
+   "color": "#F48FB1",
+   "points": [
+    [
+     505,
+     790
+    ],
+    [
+     418,
+     665
+    ],
+    [
+     420,
+     930
+    ],
+    [
+     540,
+     915
+    ]
+   ]
+  },
+  {
+   "type": "macro",
+   "t_start": 5.3,
+   "t_end": 6.25,
+   "center": [
+    520,
+    840
+   ],
+   "zoom": 2.0
+  },
+  {
+   "type": "arrow",
+   "t_start": 5.42,
+   "t_draw": 0.35,
+   "t_end": 6.25,
+   "width": 4,
+   "head": 18,
+   "points": [
+    [
+     660,
+     1010
+    ],
+    [
+     650,
+     915
+    ],
+    [
+     560,
+     885
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "t_start": 6.35,
+   "t_draw": 0.4,
+   "t_end": 7.1,
+   "width": 6,
+   "head": 26,
+   "points": [
+    [
+     560,
+     990
+    ],
+    [
+     430,
+     880
+    ],
+    [
+     390,
+     640
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "t_start": 7.1,
+   "t_end": 9.5,
+   "center": [
+    666,
+    880
+   ],
+   "label_top": 250,
+   "panels": [
+    {
+     "name": "low",
+     "label": "too low",
+     "label_color": "#FC6C6C"
+    },
+    {
+     "name": "lifted",
+     "label": "lifted",
+     "label_color": "#3FBFA8"
+    }
+   ]
+  },
+  {
+   "type": "paint_blush",
+   "panel": "low",
+   "t_start": 7.1,
+   "t_fade": 0.25,
+   "t_end": 9.5,
+   "center": [
+    548,
+    925
+   ],
+   "radius": [
+    56,
+    42
+   ],
+   "alpha": 0.36,
+   "color": "#EE6F8E"
+  },
+  {
+   "type": "paint_blush",
+   "panel": "low",
+   "t_start": 7.1,
+   "t_fade": 0.25,
+   "t_end": 9.5,
+   "center": [
+    752,
+    928
+   ],
+   "radius": [
+    56,
+    42
+   ],
+   "alpha": 0.36,
+   "color": "#EE6F8E"
+  },
+  {
+   "type": "paint_blush",
+   "panel": "lifted",
+   "t_start": 7.1,
+   "t_fade": 0.25,
+   "t_end": 9.5,
+   "center": [
+    462,
+    800
+   ],
+   "radius": [
+    92,
+    36
+   ],
+   "angle": 112,
+   "alpha": 0.34,
+   "color": "#EE6F8E"
+  },
+  {
+   "type": "paint_blush",
+   "panel": "lifted",
+   "t_start": 7.1,
+   "t_fade": 0.25,
+   "t_end": 9.5,
+   "center": [
+    840,
+    805
+   ],
+   "radius": [
+    92,
+    36
+   ],
+   "angle": 68,
+   "alpha": 0.34,
+   "color": "#EE6F8E"
+  },
+  {
+   "type": "sparkle",
+   "panel": "lifted",
+   "t_start": 7.8,
+   "t_end": 9.5,
+   "size": 24,
+   "points": [
+    [
+     440,
+     650
+    ],
+    [
+     890,
+     650
+    ],
+    [
+     415,
+     840
+    ],
+    [
+     925,
+     840
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "assets/sfx/ding_open.wav",
+   "t": 0.0,
+   "gain_db": -19,
+   "why": "frame-0 opener"
+  },
+  {
+   "file": "assets/sfx/ding.wav",
+   "t": 0.76,
+   "gain_db": -12,
+   "why": "hook stressed word TEST VIDEO"
+  },
+  {
+   "file": "assets/sfx/bloop.wav",
+   "t": 2.68,
+   "gain_db": -19,
+   "why": "keyword TUTORIAL"
+  },
+  {
+   "file": "assets/sfx/pop.wav",
+   "t": 3.55,
+   "gain_db": -24,
+   "why": "dotted zone start dot"
+  },
+  {
+   "file": "assets/sfx/bloop.wav",
+   "t": 4.34,
+   "gain_db": -19,
+   "why": "keyword BLUSH PLACEMENT + fill"
+  },
+  {
+   "file": "assets/sfx/whoosh.wav",
+   "t": 5.22,
+   "gain_db": -17,
+   "why": "cut into macro"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 5.42,
+   "gain_db": -18,
+   "why": "arrow draw-on"
+  },
+  {
+   "file": "assets/sfx/bloop.wav",
+   "t": 6.04,
+   "gain_db": -19,
+   "why": "keyword RIGHT HERE"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 6.35,
+   "gain_db": -18,
+   "why": "lift arrow draw-on"
+  },
+  {
+   "file": "assets/sfx/click.wav",
+   "t": 7.1,
+   "gain_db": -12,
+   "why": "compare panels land"
+  },
+  {
+   "file": "assets/sfx/ding.wav",
+   "t": 7.78,
+   "gain_db": -12,
+   "why": "keyword SMALLER"
+  },
+  {
+   "file": "assets/sfx/ting.wav",
+   "t": 7.82,
+   "gain_db": -20,
+   "why": "sparkles"
+  },
+  {
+   "file": "assets/sfx/shimmer.wav",
+   "t": 7.9,
+   "gain_db": -14,
+   "why": "result reveal"
+  }
+ ]
+}

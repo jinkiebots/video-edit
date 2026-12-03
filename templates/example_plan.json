@@ -1,0 +1,24 @@
+{
+  "output": "renders/example.mp4",
+  "overlays": [{ "type": "series_title", "lead": "welcome back to", "text": "Inner Corner 101", "start": 2.5, "end": 4.5 }],
+  "title": { "text": "how to draw your\n*aegyosal*", "start": 0, "end": 2.5 },
+  "captions": {
+    "mode": "two_tier",
+    "initial_prompt": "aegyosal, concealer, lash line",
+    "replacements": { "egyosal": "aegyosal" },
+    "emphasis_words": ["aegyosal"],
+    "beats": [
+      { "lead": "it almost looks like", "emphasis": "photoshop", "position": "top", "zoom": 1.12 },
+      { "lead": "this is the", "emphasis": "worst", "variant": "pink", "position": "lower" },
+      { "lead": "you're", "emphasis": "missing a step", "sub": "here's the fix", "position": "lower" }
+    ]
+  },
+  "music": { "source": "sources/music.m4a", "volume_db": -18 },
+  "segments": [
+    { "source": "sources/clip1.mov", "in": 0.0, "out": 4.2, "silence_trim": true },
+    { "type": "macro_insert", "source": "sources/clip1.mov", "in": 4.2, "out": 5.3, "zoom": 2.6, "target": { "x": 0.58, "y": 0.42 },
+      "label": "darker edge", "label_position": "top", "arrow": true },
+    { "source": "sources/clip1.mov", "in": 5.3, "out": 9.0, "zoom": 1.1, "reframe": "face" },
+    { "source": "sources/clip2.mov", "in": 1.0, "out": 6.0, "zoom": { "from": 1.0, "to": 1.15, "mode": "ramp", "duration": 0.8 } }
+  ]
+}

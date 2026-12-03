@@ -1,0 +1,501 @@
+{
+  "name": "default",
+  "description": "Neutral baseline. Every visual and audio choice the renderer makes is a key here; sizes are 1080x1920 reference pixels. Other styles can set \"extends\": \"default.json\" and override only what differs.",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crf": 18,
+    "preset": "medium",
+    "intermediate_crf": 12,
+    "intermediate_preset": "veryfast",
+    "audio_bitrate": "192k",
+    "preview_scale": 0.5,
+    "preview_crf": 30,
+    "preview_preset": "ultrafast"
+  },
+  "safe_zone": {
+    "top": 0.08,
+    "bottom": 0.2,
+    "left": 0.06,
+    "right": 0.12,
+    "inner_padding": 8
+  },
+  "reframe": {
+    "mode": "center",
+    "center_anchor_x": 0.5,
+    "blur_sigma": 40,
+    "blur_brightness": -0.06,
+    "blur_saturation": 1.1,
+    "foreground_y": 0.5,
+    "face": {
+      "sample_interval": 0.5,
+      "smoothing": 0.35,
+      "min_confidence": 0.6,
+      "min_face_frac": 0.06,
+      "yunet_model": null,
+      "haar_cascade": null
+    }
+  },
+  "zoom": {
+    "default_scale": 1.0,
+    "mode": "cut",
+    "ramp_duration": 0.6,
+    "easing": "ease_in_out",
+    "anchor_x": 0.5,
+    "anchor_y": 0.42,
+    "supersample": 2
+  },
+  "silence_trim": {
+    "enabled": false,
+    "threshold_db": -35,
+    "min_silence": 0.35,
+    "padding": 0.08,
+    "min_keep": 0.15
+  },
+  "captions": {
+    "enabled": true,
+    "model": "small",
+    "compute_type": "int8",
+    "language": null,
+    "beam_size": 5,
+    "vad_filter": false,
+    "initial_prompt": null,
+    "words_per_chunk": 3,
+    "max_chunk_gap": 0.6,
+    "break_on_punctuation": true,
+    "hold_after": 0.3,
+    "strip_punctuation": true,
+    "text_case": "none",
+    "font": "/System/Library/Fonts/Avenir Next.ttc",
+    "font_index": 8,
+    "size": 78,
+    "color": "#FFFFFF",
+    "highlight_active": true,
+    "highlight_color": "#FFE14D",
+    "highlight_box": {
+      "enabled": false,
+      "color": "#FF4FA3",
+      "text_color": "#FFFFFF",
+      "padding": [
+        14,
+        6
+      ],
+      "radius": 14
+    },
+    "line_box": {
+      "enabled": false,
+      "color": "#000000B0",
+      "padding": [
+        24,
+        10
+      ],
+      "radius": 16
+    },
+    "outline_width": 6,
+    "outline_color": "#000000",
+    "shadow": {
+      "enabled": true,
+      "color": "#000000A0",
+      "offset": [
+        0,
+        5
+      ],
+      "blur": 5
+    },
+    "line_spacing": 1.05,
+    "word_spacing": 1.0,
+    "max_lines": 2,
+    "max_width_frac": 0.95,
+    "position": {
+      "x": 0.5,
+      "y": 0.66,
+      "anchor": "center"
+    },
+    "pop_in": {
+      "enabled": true,
+      "mode": "word",
+      "frames": 4,
+      "start_scale": 0.8,
+      "overshoot": 1.08
+    },
+    "mode": "chunks"
+  },
+  "two_tier": {
+    "build": "word",
+    "emphasis_as_unit": true,
+    "fill_gaps": true,
+    "auto_tier": "lead",
+    "auto_words_per_chunk": 4,
+    "hold_after": 0.25,
+    "fade_out": 0,
+    "default_position": "lower",
+    "positions": {
+      "top": {
+        "x": 0.5,
+        "y": 0.17
+      },
+      "lower": {
+        "x": 0.5,
+        "y": 0.67
+      }
+    },
+    "default_variant": "yellow",
+    "emphasis_zoom": null,
+    "emphasis_zoom_anchor": {
+      "x": 0.5,
+      "y": 0.42
+    },
+    "lead": {
+      "font": [
+        [
+          "/System/Library/Fonts/Avenir Next.ttc",
+          2
+        ],
+        [
+          "/System/Library/Fonts/HelveticaNeue.ttc",
+          1
+        ]
+      ],
+      "size": 38,
+      "color": "#FFFFFF",
+      "text_case": "lower",
+      "outline_width": 0,
+      "shadow": {
+        "enabled": true,
+        "color": "#00000090",
+        "offset": [
+          0,
+          2
+        ],
+        "blur": 4
+      },
+      "line_spacing": 1.05,
+      "max_lines": 2,
+      "max_width_frac": 0.9,
+      "gap": 0
+    },
+    "emphasis": {
+      "font": [
+        "/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf",
+        [
+          "/System/Library/Fonts/Avenir Next.ttc",
+          8
+        ]
+      ],
+      "size": 130,
+      "color": "#FFF1A8",
+      "text_case": "upper",
+      "outline_width": 0,
+      "outline_color": "#FFFFFF",
+      "shadow": {
+        "enabled": true,
+        "color": "#00000070",
+        "offset": [
+          0,
+          6
+        ],
+        "blur": 10
+      },
+      "line_spacing": 0.95,
+      "max_lines": 2,
+      "max_width_frac": 1.0,
+      "gap": 2,
+      "pop": {
+        "enabled": true,
+        "frames": 5,
+        "start_scale": 0.85,
+        "overshoot": 1.0
+      }
+    },
+    "sub": {
+      "font": [
+        [
+          "/System/Library/Fonts/Avenir Next.ttc",
+          2
+        ],
+        [
+          "/System/Library/Fonts/HelveticaNeue.ttc",
+          1
+        ]
+      ],
+      "size": 38,
+      "color": "#FFFFFF",
+      "text_case": "lower",
+      "outline_width": 0,
+      "shadow": {
+        "enabled": true,
+        "color": "#00000090",
+        "offset": [
+          0,
+          2
+        ],
+        "blur": 4
+      },
+      "line_spacing": 1.05,
+      "max_lines": 2,
+      "max_width_frac": 0.9,
+      "gap": 6
+    },
+    "variants": {
+      "yellow": {
+        "color": "#FFF1A8"
+      },
+      "pink": {
+        "color": "#FF5A7A",
+        "outline_width": 3,
+        "outline_color": "#FFFFFF"
+      }
+    }
+  },
+  "title": {
+    "enabled": true,
+    "start": 0,
+    "end": 2.6,
+    "font": "/System/Library/Fonts/Supplemental/Futura.ttc",
+    "font_index": 4,
+    "size": 120,
+    "color": "#FFFFFF",
+    "keyword_font": "/System/Library/Fonts/Supplemental/Futura.ttc",
+    "keyword_font_index": 4,
+    "keyword_color": "#FF4FA3",
+    "keyword_size_scale": 1.0,
+    "text_case": "none",
+    "outline_width": 7,
+    "outline_color": "#000000",
+    "shadow": {
+      "enabled": true,
+      "color": "#000000A0",
+      "offset": [
+        0,
+        6
+      ],
+      "blur": 6
+    },
+    "line_box": {
+      "enabled": false,
+      "color": "#000000B0",
+      "padding": [
+        24,
+        10
+      ],
+      "radius": 16
+    },
+    "line_spacing": 1.0,
+    "word_spacing": 1.0,
+    "max_lines": 4,
+    "max_width_frac": 1.0,
+    "position": {
+      "x": 0.5,
+      "y": 0.14,
+      "anchor": "top"
+    },
+    "animation": {
+      "type": "pop",
+      "frames": 5,
+      "start_scale": 0.7,
+      "overshoot": 1.06,
+      "fade_in": 0,
+      "fade_out": 0.15
+    },
+    "keep_lines": true
+  },
+  "series_title": {
+    "duration": 2.5,
+    "default_position": "top",
+    "positions": {
+      "top": {
+        "x": 0.5,
+        "y": 0.16
+      },
+      "lower": {
+        "x": 0.5,
+        "y": 0.66
+      }
+    },
+    "fade_out": 0.2,
+    "lead": {
+      "font": [
+        [
+          "/System/Library/Fonts/Avenir Next.ttc",
+          2
+        ],
+        [
+          "/System/Library/Fonts/HelveticaNeue.ttc",
+          1
+        ]
+      ],
+      "size": 40,
+      "color": "#FFFFFF",
+      "text_case": "lower",
+      "outline_width": 0,
+      "shadow": {
+        "enabled": true,
+        "color": "#00000090",
+        "offset": [
+          0,
+          2
+        ],
+        "blur": 4
+      },
+      "line_spacing": 1.05,
+      "max_lines": 2,
+      "max_width_frac": 0.9,
+      "gap": 0
+    },
+    "main": {
+      "font": [
+        [
+          "/System/Library/Fonts/Supplemental/SignPainter.ttc",
+          1
+        ],
+        [
+          "/System/Library/Fonts/Supplemental/SnellRoundhand.ttc",
+          2
+        ]
+      ],
+      "size": 150,
+      "color": "#B48CFF",
+      "text_case": "none",
+      "outline_width": 0,
+      "shadow": {
+        "enabled": true,
+        "color": "#00000060",
+        "offset": [
+          0,
+          4
+        ],
+        "blur": 8
+      },
+      "line_spacing": 1.0,
+      "max_lines": 2,
+      "gap": -14,
+      "pop": {
+        "enabled": true,
+        "frames": 6,
+        "start_scale": 0.8,
+        "overshoot": 1.04
+      }
+    },
+    "sparkles": {
+      "enabled": true,
+      "color": "#B48CFF",
+      "size": 24,
+      "inner_ratio": 0.26,
+      "placements": [
+        [
+          -0.05,
+          0.45,
+          1.0,
+          "star"
+        ],
+        [
+          1.05,
+          0.35,
+          0.7,
+          "plus"
+        ],
+        [
+          0.97,
+          1.02,
+          1.25,
+          "star"
+        ],
+        [
+          0.04,
+          1.05,
+          0.6,
+          "plus"
+        ]
+      ],
+      "shadow": {
+        "enabled": true,
+        "color": "#00000050",
+        "offset": [
+          0,
+          2
+        ],
+        "blur": 3
+      }
+    }
+  },
+  "macro": {
+    "zoom": 2.5,
+    "duration": 1.2,
+    "feature_screen_y": 0.5,
+    "fallback_targets": {
+      "eyes": [
+        0.5,
+        0.4
+      ],
+      "lips": [
+        0.5,
+        0.56
+      ],
+      "cheek": [
+        0.62,
+        0.47
+      ]
+    },
+    "face_ratios": {
+      "eyes": [
+        0.0,
+        -0.12
+      ],
+      "lips": [
+        0.0,
+        0.28
+      ],
+      "cheek": [
+        0.22,
+        0.1
+      ]
+    },
+    "label": {
+      "size": 120
+    },
+    "arrow": {
+      "enabled": true,
+      "color": "#FFFFFF",
+      "width": 9,
+      "head": 34,
+      "head_angle": 32,
+      "curve": 0.3,
+      "wobble": 2.5,
+      "start_gap": 24,
+      "end_gap": 70,
+      "start_offset": 0.25,
+      "draw_on": 0.2,
+      "shadow": {
+        "enabled": true,
+        "color": "#00000070",
+        "offset": [
+          0,
+          2
+        ],
+        "blur": 3
+      }
+    },
+    "suppress_captions": true
+  },
+  "audio": {
+    "target_lufs": -14,
+    "true_peak": -1.5,
+    "lra": 11,
+    "voice_highpass": 80,
+    "music": {
+      "volume_db": -16,
+      "start": 0,
+      "fade_in": 0.5,
+      "fade_out": 1.0,
+      "duck": {
+        "enabled": true,
+        "threshold": 0.03,
+        "ratio": 8,
+        "attack": 20,
+        "release": 350,
+        "makeup": 1
+      }
+    }
+  }
+}

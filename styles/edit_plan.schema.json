@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "edit_plan.schema.json",
+  "title": "Short-form edit plan",
+  "description": "Input to scripts/render_edit.py. The plan says what to cut, say and show; the style JSON says how it looks. Caption and overlay times are on the OUTPUT timeline (after cuts and silence trim). Relative paths resolve against the working directory, then the plan's directory, then the repo root.",
+  "type": "object",
+  "required": ["segments"],
+  "additionalProperties": false,
+  "properties": {
+    "output": { "type": "string", "description": "Output mp4 path. --output overrides it." },
+    "style_overrides": { "type": "object", "description": "Deep-merged over the style JSON for this plan only." },
+    "segments": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Ordered. Each segment is a hard cut.",
+      "items": { "$ref": "#/$defs/segment" }
+    },
+    "title": {
+      "type": "object",
+      "description": "Hook title overlay. Any style.title key may be overridden here (start, end, position, size, ...).",
+      "properties": {
+        "text": { "type": "string", "description": "Use \\n for line breaks and *word* for the highlighted keyword (second font/colour)." },
+        "lines": { "type": "array", "items": { "type": "string" }, "description": "Alternative to text: one string per line." },
+        "start": { "type": "number", "minimum": 0 },
+        "end": { "type": "number", "minimum": 0 },
+        "position": { "$ref": "#/$defs/position" }
+      }
+    },
+    "overlays": {
+      "type": "array",
+      "description": "Extra timed overlays.",
+      "items": {
+        "type": "object",
+        "required": ["text"],
+        "properties": {
+          "type": { "const": "series_title", "description": "Script-font series title with sparkles (style.series_title)." },
+          "lead": { "type": "string", "description": "Small line above, e.g. 'welcome back to'." },
+          "text": { "type": "string", "description": "Main series name, e.g. 'Inner Corner 101'." },
+          "start": { "type": "number", "minimum": 0 },
+          "end": { "type": "number", "minimum": 0 },
+          "position": { "$ref": "#/$defs/positionRef" },
+          "style": { "type": "object", "description": "Overrides merged over style.series_title." }
+        }
+      }
+    },
+    "captions": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "default": true },
+        "mode": { "enum": ["chunks", "two_tier"], "description": "Overrides style.captions.mode. chunks = N-word captions with active-word highlight; two_tier = lead line + emphasis word beats." },
+        "transcript": { "type": "string", "description": "Word-timestamp JSON ({words:[{word,start,end}]} or a bare list) to skip whisper. Times on the output timeline." },
+        "initial_prompt": { "type": "string", "description": "Whisper prompt; list unusual vocabulary (e.g. 'aegyosal') to improve spelling." },
+        "language": { "type": ["string", "null"] },
+        "replacements": { "type": "object", "additionalProperties": { "type": "string" }, "description": "Case-insensitive whole-word fixes for misheard words." },
+        "emphasis_words": { "type": "array", "items": { "type": "string" }, "description": "two_tier auto-fill: these words become the emphasis tier when they occur in uncaptioned speech." },
+        "beats": {
+          "type": "array",
+          "description": "two_tier beats in spoken order. Text is matched to whisper words in order to get timing; words appear as they are spoken and the emphasis pops in on its first word.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "lead": { "type": "string", "description": "Small lowercase line above the emphasis." },
+              "emphasis": { "type": "string", "description": "Huge ALL-CAPS word or phrase." },
+              "sub": { "type": "string", "description": "Optional small line under the emphasis." },
+              "variant": { "type": "string", "description": "Key of style.two_tier.variants, e.g. yellow or pink." },
+              "position": { "$ref": "#/$defs/positionRef" },
+              "start": { "type": "number", "minimum": 0, "description": "Output time; used when text cannot be matched, and as a lower bound." },
+              "end": { "type": "number", "minimum": 0 },
+              "zoom": { "type": "number", "minimum": 1, "description": "Cut-zoom (e.g. 1.12) from the emphasis word to the end of the beat." }
+            },
+            "anyOf": [{ "required": ["lead"] }, { "required": ["emphasis"] }, { "required": ["sub"] }]
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string" },
+        "volume_db": { "type": "number" },
+        "start": { "type": "number", "minimum": 0, "description": "Offset into the music file." },
+        "fade_in": { "type": "number", "minimum": 0 },
+        "fade_out": { "type": "number", "minimum": 0 },
+        "duck": { "type": "object", "description": "Overrides style.audio.music.duck (sidechaincompress)." }
+      }
+    }
+  },
+  "$defs": {
+    "position": {
+      "type": "object",
+      "properties": {
+        "x": { "type": "number", "minimum": 0, "maximum": 1 },
+        "y": { "type": "number", "minimum": 0, "maximum": 1 },
+        "anchor": { "enum": ["top", "center", "bottom"] }
+      }
+    },
+    "positionRef": {
+      "description": "A named position from the style (e.g. 'top', 'lower'), a y fraction, or {x, y, anchor}. Always clamped into the safe zone.",
+      "oneOf": [{ "type": "string" }, { "type": "number" }, { "$ref": "#/$defs/position" }]
+    },
+    "segment": {
+      "type": "object",
+      "required": ["source"],
+      "properties": {
+        "type": { "enum": ["clip", "macro_insert"], "default": "clip" },
+        "source": { "type": "string" },
+        "in": { "type": "number", "minimum": 0, "description": "Source seconds. Default 0." },
+        "out": { "type": "number", "minimum": 0, "description": "Source seconds. Default end of file (macro_insert: in + style.macro.duration)." },
+        "audio_stream": { "type": "integer", "minimum": 0, "default": 0, "description": "Index among audio streams (0:a:N). iPhone .MOV: 0 is AAC; skip APAC." },
+        "mute": { "type": "boolean" },
+        "reframe": { "enum": ["center", "blur", "face", "fit"], "description": "Overrides style.reframe.mode. 9:16 sources always use fit." },
+        "silence_trim": {
+          "description": "true/false, or an object overriding style.silence_trim (threshold_db, min_silence, padding, min_keep). Default off for macro_insert.",
+          "oneOf": [{ "type": "boolean" }, { "type": "object" }]
+        },
+        "zoom": {
+          "description": "Punch-in. A number is a hard cut-zoom for the whole segment; an object can ramp. For macro_insert: the crop factor (2-3).",
+          "oneOf": [
+            { "type": "number", "minimum": 1 },
+            {
+              "type": "object",
+              "properties": {
+                "from": { "type": "number", "minimum": 1 },
+                "to": { "type": "number", "minimum": 1 },
+                "mode": { "enum": ["cut", "ramp"] },
+                "duration": { "type": "number", "minimum": 0 },
+                "easing": { "enum": ["linear", "ease_in_out", "ease_out"] },
+                "anchor_x": { "type": "number", "minimum": 0, "maximum": 1 },
+                "anchor_y": { "type": "number", "minimum": 0, "maximum": 1 }
+              }
+            }
+          ]
+        },
+        "target": {
+          "description": "macro_insert: 'eyes', 'lips', 'left_eye', 'right_eye', 'nose', 'cheek' (needs a face model, else style.macro.fallback_targets), or explicit normalised source coordinates.",
+          "oneOf": [
+            { "type": "string" },
+            { "type": "object", "required": ["x", "y"], "properties": { "x": { "type": "number" }, "y": { "type": "number" } } }
+          ]
+        },
+        "label": { "type": "string", "description": "macro_insert: label drawn in the emphasis style." },
+        "label_variant": { "type": "string" },
+        "label_position": { "$ref": "#/$defs/positionRef" },
+        "arrow": { "description": "macro_insert: hand-drawn arrow toward the feature; true/false or overrides of style.macro.arrow.", "oneOf": [{ "type": "boolean" }, { "type": "object" }] },
+        "suppress_captions": { "type": "boolean", "description": "macro_insert: hide captions while the labelled insert is on screen (default style.macro.suppress_captions)." }
+      }
+    }
+  }
+}

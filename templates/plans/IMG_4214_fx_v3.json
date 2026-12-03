@@ -1,0 +1,407 @@
+{
+ "source": "sources/IMG_4214.MOV",
+ "track": "renders/track/track.json",
+ "track_segments": [
+  {
+   "track": "renders/track/track_hook.json",
+   "t_start": 0.0,
+   "t_end": 1.7
+  }
+ ],
+ "output": "renders/fx/IMG_4214_fx_v3.mp4",
+ "audio_stream": "0:a:0",
+ "supersample": 3,
+ "notes": "v3 modelled on R26 (her blush placement reel): split-face hook with dashed centre line + x/check, dotted zone oval with a tiny leader label, pink blend arrow in the close-up, cream lift arrow + check, square inset diagram over the chest. Hook events use track_hook.json anchor (t=1.0) coordinates; later events use track.json anchor (t=4.75).",
+ "events": [
+  {
+   "type": "arrow",
+   "t_start": 0.55,
+   "t_draw": 0.3,
+   "t_end": 1.68,
+   "width": 2.6,
+   "head": 0,
+   "dash": [
+    10,
+    8
+   ],
+   "color": "#FFFFFF",
+   "points": [
+    [
+     585,
+     760
+    ],
+    [
+     588,
+     1050
+    ],
+    [
+     590,
+     1340
+    ]
+   ]
+  },
+  {
+   "type": "skin_blush",
+   "t_start": 0.55,
+   "t_fade": 0.25,
+   "t_end": 1.68,
+   "center": [
+    455,
+    1160
+   ],
+   "radius": [
+    58,
+    48
+   ],
+   "alpha": 0.5,
+   "color": "#F08CB0"
+  },
+  {
+   "type": "skin_blush",
+   "t_start": 0.55,
+   "t_fade": 0.25,
+   "t_end": 1.68,
+   "center": [
+    765,
+    1092
+   ],
+   "radius": [
+    80,
+    32
+   ],
+   "angle": 30,
+   "alpha": 0.5,
+   "color": "#F08CB0"
+  },
+  {
+   "type": "mark",
+   "kind": "x",
+   "t_start": 0.78,
+   "t_end": 1.68,
+   "center": [
+    412,
+    1226
+   ],
+   "size": 44,
+   "width": 6,
+   "color": "#F38BA8"
+  },
+  {
+   "type": "mark",
+   "kind": "check",
+   "t_start": 1.2,
+   "t_end": 1.68,
+   "center": [
+    752,
+    1216
+   ],
+   "size": 48,
+   "width": 6,
+   "color": "#A5E8C9"
+  },
+  {
+   "type": "dotted_oval",
+   "t_start": 3.6,
+   "t_draw": 0.35,
+   "t_end": 6.8,
+   "center": [
+    480,
+    790
+   ],
+   "radius": [
+    46,
+    92
+   ],
+   "angle": -30,
+   "color": "#F6A9C4",
+   "dot": 2.0,
+   "gap": 9
+  },
+  {
+   "type": "label",
+   "text": "blush",
+   "t_start": 4.62,
+   "t_end": 5.3,
+   "at": [
+    300,
+    1002
+   ],
+   "size": 44,
+   "leader": [
+    [
+     328,
+     968
+    ],
+    [
+     360,
+     905
+    ],
+    [
+     438,
+     868
+    ]
+   ]
+  },
+  {
+   "type": "macro",
+   "t_start": 5.3,
+   "t_end": 6.25,
+   "center": [
+    520,
+    820
+   ],
+   "zoom": 1.6
+  },
+  {
+   "type": "arrow",
+   "t_start": 5.45,
+   "t_draw": 0.3,
+   "t_end": 6.25,
+   "width": 3,
+   "head": 12,
+   "color": "#F6A9C4",
+   "points": [
+    [
+     456,
+     748
+    ],
+    [
+     430,
+     700
+    ],
+    [
+     398,
+     652
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "t_start": 6.35,
+   "t_draw": 0.3,
+   "t_end": 6.8,
+   "width": 3,
+   "head": 13,
+   "color": "#FFE9A8",
+   "points": [
+    [
+     560,
+     905
+    ],
+    [
+     505,
+     822
+    ],
+    [
+     468,
+     732
+    ]
+   ]
+  },
+  {
+   "type": "mark",
+   "kind": "check",
+   "t_start": 6.45,
+   "t_end": 6.8,
+   "center": [
+    600,
+    960
+   ],
+   "size": 40,
+   "width": 5.5,
+   "color": "#A5E8C9"
+  },
+  {
+   "type": "inset",
+   "t_start": 6.8,
+   "t_end": 9.5,
+   "box": [
+    300,
+    1330,
+    780,
+    1810
+   ],
+   "still_time": 1.8,
+   "crop": [
+    385,
+    690,
+    985,
+    1290
+   ],
+   "paints": [
+    {
+     "center": [
+      592,
+      1050
+     ],
+     "radius": [
+      56,
+      46
+     ],
+     "alpha": 0.55,
+     "color": "#F08CB0"
+    },
+    {
+     "center": [
+      868,
+      950
+     ],
+     "radius": [
+      72,
+      28
+     ],
+     "angle": 30,
+     "alpha": 0.55,
+     "color": "#F08CB0"
+    }
+   ],
+   "lines": [
+    {
+     "points": [
+      [
+       712,
+       700
+      ],
+      [
+       716,
+       1000
+      ],
+      [
+       712,
+       1285
+      ]
+     ],
+     "width": 3,
+     "head": 0,
+     "dash": [
+      12,
+      9
+     ],
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       600,
+       1012
+      ],
+      [
+       540,
+       1012
+      ],
+      [
+       478,
+       1012
+      ]
+     ],
+     "width": 4.2,
+     "head": 17,
+     "color": "#FFFFFF"
+    },
+    {
+     "points": [
+      [
+       838,
+       1012
+      ],
+      [
+       868,
+       962
+      ],
+      [
+       902,
+       902
+      ]
+     ],
+     "width": 4.2,
+     "head": 17,
+     "color": "#FFE9A8"
+    }
+   ],
+   "marks": [
+    {
+     "kind": "x",
+     "center": [
+      528,
+      1150
+     ],
+     "size": 56,
+     "width": 8,
+     "color": "#F38BA8"
+    },
+    {
+     "kind": "check",
+     "center": [
+      882,
+      1150
+     ],
+     "size": 62,
+     "width": 8,
+     "color": "#A5E8C9"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "assets/sfx/ding_open.wav",
+   "t": 0.0,
+   "gain_db": -20,
+   "why": "frame-0 opener"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 0.55,
+   "gain_db": -22,
+   "why": "centre line draws"
+  },
+  {
+   "file": "assets/sfx/pop.wav",
+   "t": 0.78,
+   "gain_db": -20,
+   "why": "x mark"
+  },
+  {
+   "file": "assets/sfx/ding.wav",
+   "t": 1.2,
+   "gain_db": -15,
+   "why": "check mark"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 3.6,
+   "gain_db": -22,
+   "why": "zone oval"
+  },
+  {
+   "file": "assets/sfx/bloop.wav",
+   "t": 4.34,
+   "gain_db": -20,
+   "why": "BLUSH PLACEMENT"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 5.45,
+   "gain_db": -20,
+   "why": "blend arrow"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 6.35,
+   "gain_db": -22,
+   "why": "lift arrow"
+  },
+  {
+   "file": "assets/sfx/click.wav",
+   "t": 6.8,
+   "gain_db": -16,
+   "why": "inset pops in"
+  },
+  {
+   "file": "assets/sfx/ding.wav",
+   "t": 7.78,
+   "gain_db": -15,
+   "why": "SMALLER"
+  }
+ ]
+}

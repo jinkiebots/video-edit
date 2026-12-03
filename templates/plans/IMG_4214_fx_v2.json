@@ -1,0 +1,266 @@
+{
+ "source": "sources/IMG_4214.MOV",
+ "track": "renders/track/track.json",
+ "output": "renders/fx/IMG_4214_fx_v2.mp4",
+ "audio_stream": "0:a:0",
+ "supersample": 3,
+ "notes": "v2 after side-by-side review against R28, R29, R25, R17: hairline cream dots, faint fill, thin arrows, cream comparison card instead of a split face, no sparkles, fewer SFX.",
+ "events": [
+  {
+   "type": "dotted_path",
+   "t_start": 3.55,
+   "t_draw": 0.8,
+   "t_end": 6.8,
+   "closed": true,
+   "points": [
+    [
+     522,
+     792
+    ],
+    [
+     428,
+     680
+    ],
+    [
+     436,
+     905
+    ]
+   ],
+   "color": "#FFF0C8",
+   "start_color": "#FFF0C8",
+   "dot": 1.9,
+   "gap": 9.5
+  },
+  {
+   "type": "fill_poly",
+   "t_start": 4.34,
+   "t_fade": 0.35,
+   "t_end": 6.8,
+   "alpha": 0.26,
+   "feather": 5,
+   "color": "#F7A8B8",
+   "points": [
+    [
+     522,
+     792
+    ],
+    [
+     428,
+     680
+    ],
+    [
+     436,
+     905
+    ]
+   ]
+  },
+  {
+   "type": "macro",
+   "t_start": 5.3,
+   "t_end": 6.25,
+   "center": [
+    520,
+    820
+   ],
+   "zoom": 1.6
+  },
+  {
+   "type": "arrow",
+   "t_start": 5.45,
+   "t_draw": 0.3,
+   "t_end": 6.25,
+   "width": 3,
+   "head": 13,
+   "color": "#FFFFFF",
+   "points": [
+    [
+     612,
+     968
+    ],
+    [
+     622,
+     880
+    ],
+    [
+     540,
+     830
+    ]
+   ]
+  },
+  {
+   "type": "arrow",
+   "t_start": 6.35,
+   "t_draw": 0.35,
+   "t_end": 6.8,
+   "width": 3,
+   "head": 14,
+   "color": "#FFFFFF",
+   "dash": [
+    9,
+    7
+   ],
+   "points": [
+    [
+     600,
+     905
+    ],
+    [
+     520,
+     850
+    ],
+    [
+     462,
+     722
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "t_start": 6.8,
+   "t_end": 9.5,
+   "still_time": 1.8,
+   "crop": [
+    430,
+    700,
+    950,
+    1302
+   ],
+   "background": "#FDF8F4",
+   "ink": "#593F37",
+   "push_in": 0.03,
+   "panels": [
+    {
+     "box": [
+      76,
+      790,
+      508,
+      1290
+     ],
+     "label": "too low",
+     "sublabel": "drags the face down",
+     "paints": [
+      {
+       "center": [
+        592,
+        1050
+       ],
+       "radius": [
+        56,
+        46
+       ],
+       "alpha": 0.55,
+       "color": "#F08CB0",
+       "softness": 0.7
+      },
+      {
+       "center": [
+        848,
+        1050
+       ],
+       "radius": [
+        42,
+        44
+       ],
+       "alpha": 0.55,
+       "color": "#F08CB0",
+       "softness": 0.7
+      }
+     ]
+    },
+    {
+     "box": [
+      572,
+      790,
+      1004,
+      1290
+     ],
+     "label": "lifted",
+     "sublabel": "cheekbone to temple",
+     "paints": [
+      {
+       "center": [
+        515,
+        962
+       ],
+       "radius": [
+        82,
+        33
+       ],
+       "angle": 28,
+       "alpha": 0.5,
+       "color": "#F08CB0",
+       "softness": 0.7
+      },
+      {
+       "center": [
+        862,
+        955
+       ],
+       "radius": [
+        62,
+        28
+       ],
+       "angle": -30,
+       "alpha": 0.5,
+       "color": "#F08CB0",
+       "softness": 0.7
+      }
+     ]
+    }
+   ],
+   "sub_size": 30,
+   "label_size": 46,
+   "label_gap": 60
+  }
+ ],
+ "sfx": [
+  {
+   "file": "assets/sfx/ding_open.wav",
+   "t": 0.0,
+   "gain_db": -20,
+   "why": "frame-0 opener"
+  },
+  {
+   "file": "assets/sfx/ding.wav",
+   "t": 0.76,
+   "gain_db": -14,
+   "why": "TEST VIDEO keyword"
+  },
+  {
+   "file": "assets/sfx/pop.wav",
+   "t": 3.55,
+   "gain_db": -24,
+   "why": "start dot"
+  },
+  {
+   "file": "assets/sfx/bloop.wav",
+   "t": 4.34,
+   "gain_db": -20,
+   "why": "BLUSH PLACEMENT + fill"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 5.45,
+   "gain_db": -20,
+   "why": "arrow draw-on in macro"
+  },
+  {
+   "file": "assets/sfx/tick.wav",
+   "t": 6.35,
+   "gain_db": -20,
+   "why": "lift arrow"
+  },
+  {
+   "file": "assets/sfx/click.wav",
+   "t": 6.8,
+   "gain_db": -14,
+   "why": "card lands"
+  },
+  {
+   "file": "assets/sfx/ding.wav",
+   "t": 7.78,
+   "gain_db": -15,
+   "why": "SMALLER keyword"
+  }
+ ]
+}

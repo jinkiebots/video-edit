@@ -1,0 +1,39 @@
+{
+  "extends": "default.json",
+  "name": "test-boxed",
+  "description": "Engine test style: contrasts with default on every text and framing parameter. Not tuned to any creator.",
+  "reframe": { "mode": "blur", "blur_sigma": 60, "blur_brightness": -0.12 },
+  "zoom": { "mode": "ramp", "ramp_duration": 0.8, "anchor_y": 0.5 },
+  "captions": {
+    "words_per_chunk": 2,
+    "text_case": "upper",
+    "font": "/System/Library/Fonts/HelveticaNeue.ttc",
+    "font_index": 9,
+    "size": 92,
+    "color": "#FFFFFF",
+    "highlight_color": "#FFFFFF",
+    "highlight_box": { "enabled": true, "color": "#FF3D8BFF", "text_color": "#FFFFFF", "padding": [16, 8], "radius": 18 },
+    "outline_width": 0,
+    "shadow": { "enabled": true, "color": "#00000090", "offset": [0, 4], "blur": 10 },
+    "position": { "x": 0.5, "y": 0.56 },
+    "pop_in": { "enabled": true, "mode": "chunk", "frames": 3, "start_scale": 0.85, "overshoot": 1.05 }
+  },
+  "title": {
+    "end": 3.0,
+    "font": "/System/Library/Fonts/HelveticaNeue.ttc",
+    "font_index": 1,
+    "size": 96,
+    "color": "#111111",
+    "keyword_font": "/System/Library/Fonts/Supplemental/Didot.ttc",
+    "keyword_font_index": 1,
+    "keyword_color": "#E0006F",
+    "keyword_size_scale": 1.25,
+    "outline_width": 0,
+    "shadow": { "enabled": false },
+    "line_box": { "enabled": true, "color": "#FFFFFFF0", "padding": [26, 12], "radius": 20 },
+    "line_spacing": 1.25,
+    "position": { "x": 0.5, "y": 0.2, "anchor": "top" },
+    "animation": { "type": "none", "fade_in": 0.2, "fade_out": 0.25 }
+  },
+  "audio": { "music": { "volume_db": -12, "duck": { "threshold": 0.02, "ratio": 12 } } }
+}
