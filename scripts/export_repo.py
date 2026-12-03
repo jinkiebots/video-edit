@@ -7,7 +7,7 @@ What it does:
 - Copies the skill (code, plans, styles, docs, synthesised sounds), the brand file and fonts, and the parts of
   ~/Desktop/videos that are the user's own work (ideas, scripts, how-to, sounds list, finished reels).
 - Never copies the reference creator's reels, transcripts or sound clips, RedNote images, CapCut library audio,
-  renders, models or downloaded tools. Those stay on this Mac.
+  renders, models, downloaded tools or finished reels (they show the user's face). Those stay on this Mac.
 - Applies the local, never-exported replacement list in .export_terms.json to every text file (names, handles,
   links and reel IDs become neutral labels), then fails if any of those terms remain.
 Re-run it after changes, then commit and push from OUT_DIR. Files in OUT_DIR are replaced; its .git is kept.
@@ -40,7 +40,6 @@ captions and a light sound kit. No colour filters.
 | `assets/sfx/` | Synthesised sound effects (original, safe to use) |
 | `brand/` | Brand file for the reel-editor review flow, plus fonts (Poppins and Jellee, SIL OFL) |
 | `videos/ideas/` | Reel ideas (living notes), voice guide and scripts |
-| `videos/output videos/` | Finished reels |
 | `videos/` | An example reel project (`README.md`, `.reel-project.json`, `editing style/STYLE.md`). Duplicate the pattern with `scripts/project.py init` |
 
 Reference reels, transcripts, sound clips, third-party images and CapCut library audio are kept locally and are not
@@ -63,7 +62,6 @@ items = [
     (HOME / "reels" / "brand.md", "brand/brand.md"), (HOME / "reels" / "brand.json", "brand/brand.json"),
     (HOME / "reels" / "fonts", "brand/fonts"),
     (VID / "ideas", "videos/ideas"),
-    (VID / "output videos", "videos/output videos"),
     (VID / "sounds" / "SOUNDS.md", "videos/sounds/SOUNDS.md"),
     (VID / "README.md", "videos/README.md"),
     (VID / ".reel-project.json", "videos/.reel-project.json"),
